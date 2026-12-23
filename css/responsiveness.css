@@ -1,0 +1,191 @@
+/* ==========================================================================
+   RESPONSIVIDADE.CSS — Breakpoints de layout e adaptação mobile
+   Projeto: Leão Sistemas
+   Importar SEMPRE por último no <head>
+   ========================================================================== */
+
+/* 1. Telas médias / tablets em paisagem (até 1024px) */
+@media (max-width: 1024px) {
+    .lembrete-ficticio {
+        display: none;
+    }
+
+    .links {
+        gap: 18px;
+    }
+
+    .logo img {
+        width: 205px;
+    }
+}
+
+/* 2. Tablets em retrato (até 900px) */
+@media (max-width: 900px) {
+    .logo img {
+        width: 185px;
+    }
+
+    .links {
+        gap: 14px;
+        font-size: 12.5px;
+    }
+
+    .contact-link {
+        padding: 10px 16px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .checks--valores,
+    .checks--mercados {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* 3. Celulares e navegação colapsável (até 720px) */
+@media (max-width: 720px) {
+    :root {
+        --header-height: 76px;
+    }
+
+    .logo img {
+        width: 175px;
+    }
+
+    .toggle {
+        display: inline-flex;
+    }
+
+    .contact-link {
+        display: none;
+    }
+
+    .links {
+        display: none;
+        position: absolute;
+        top: var(--header-height);
+        left: 0;
+        right: 0;
+        background-color: var(--color-bg);
+        padding: 18px 24px 22px;
+        border-top: 1px solid var(--color-border);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.14);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+        font-size: 14px;
+    }
+
+    .links.open {
+        display: flex;
+    }
+
+    .links a {
+        width: 100%;
+        padding-block: 6px;
+    }
+
+    /* Hero */
+    .hero {
+        min-height: 540px;
+        background-position: 68% center;
+    }
+
+    .hero::before {
+        background: linear-gradient(
+            90deg,
+            rgba(8, 3, 5, 0.96) 0%,
+            rgba(8, 3, 5, 0.88) 65%,
+            rgba(8, 3, 5, 0.45) 100%
+        );
+    }
+
+    .hero-copy {
+        padding: 58px 0;
+    }
+
+    .intro {
+        font-size: 14px;
+    }
+
+    /* Faixa de confiança */
+    .trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px 12px;
+    }
+
+    .trust-item {
+        border-right: 0;
+        padding: 4px 0;
+    }
+
+    /* Seções de conteúdo */
+    section.content {
+        padding: 64px 0;
+    }
+
+    .section-head {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .diffs {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    /* Caixa de contato */
+    .contact-box {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 32px 26px;
+    }
+
+    /* Rodapé */
+    .footer-top,
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-logo {
+        width: 155px;
+    }
+}
+
+/* 4. Celulares compactos (até 450px) */
+@media (max-width: 450px) {
+    :root {
+        --container-gutter: 32px;
+    }
+
+    .trust-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        min-height: 0;
+    }
+}
+
+/* 5. Acessibilidade — Preferência por redução de movimento */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

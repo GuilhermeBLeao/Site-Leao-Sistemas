@@ -1,0 +1,270 @@
+/* ==========================================================================
+   LAYOUT.CSS — Estrutura compartilhada (Cabeçalho, Navegação e Rodapé)
+   Projeto: Leão Sistemas
+   ========================================================================== */
+
+/* 1. Cabeçalho fixo no topo */
+header {
+    height: var(--header-height);
+    background-color: var(--color-bg);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.06);
+}
+
+.nav {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* 2. Lembrete de projeto fictício / portfólio */
+.lembrete-ficticio {
+    margin: 0;
+    max-width: 270px;
+    flex-shrink: 1;
+    padding: 8px 12px;
+    border-left: 3px solid var(--color-red);
+    background-color: var(--color-bg-alt);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    font-size: 11.5px;
+    font-weight: 500;
+    line-height: 1.45;
+    color: #3f3b3c;
+}
+
+/* 3. Navegação principal */
+.links {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 22px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--color-text);
+    flex-shrink: 0;
+}
+
+.links a {
+    position: relative;
+    padding-block: 4px;
+    white-space: nowrap;
+    transition: color var(--transition-fast);
+}
+
+.links a:hover,
+.links a[aria-current="page"] {
+    color: var(--color-red);
+}
+
+.links a[aria-current="page"]::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -2px;
+    height: 2px;
+    background-color: var(--color-hot);
+    border-radius: 2px;
+}
+
+/* 4. Botão CTA do cabeçalho e botão hambúrguer */
+.contact-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-hot);
+    color: #ffffff;
+    padding: 12px 20px;
+    border-radius: var(--radius-sm);
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition:
+        background-color var(--transition-fast),
+        transform var(--transition-fast);
+}
+
+.contact-link:hover {
+    background-color: var(--color-red);
+    transform: translateY(-1px);
+}
+
+.toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    background: none;
+    color: var(--color-black);
+    font-size: 26px;
+    padding: 6px;
+    cursor: pointer;
+}
+
+/* 5. Rodapé compartilhado */
+footer {
+    background-color: var(--color-black);
+    color: #ffffff;
+    padding: 36px 0 24px;
+}
+
+.footer-top,
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-top {
+    padding-bottom: 22px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--color-gray);
+}
+
+.footer-links a {
+    transition: color var(--transition-fast);
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+}
+
+.footer-bottom {
+    padding-top: 18px;
+    font-size: 11px;
+    color: #888888;
+}
+
+/* ==========================================================================
+   FOOTER — Rodapé Institucional (3 colunas)
+   ========================================================================== */
+.site-footer {
+    background-color: #0c090a;
+    color: #ffffff;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 22px 0 26px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 0.9fr;
+    align-items: center;
+    gap: 44px;
+    padding-bottom: 20px;
+}
+
+/* Coluna 1: Logo + Endereço centralizados entre si */
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+}
+
+.footer-address {
+    font-style: normal;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+    font-size: 14px;
+    line-height: 2;
+    color: #cccccc;
+}
+
+/* Coluna 2: Contatos e Redes Sociais */
+.footer-contacts {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.footer-contacts a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: #e5e5e5;
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.footer-contacts a:hover {
+    color: var(--color-hot);
+}
+
+.footer-contacts svg {
+    width: 18px;
+    height: 18px;
+    stroke: var(--color-hot);
+    fill: none;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+}
+
+/* Coluna 3: Navegação Vertical */
+.footer-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.footer-nav a {
+    font-size: 13px;
+    color: #e5e5e5;
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.footer-nav a:hover {
+    color: var(--color-hot);
+}
+
+/* Linha Inferior Centralizada */
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding-top: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 12px;
+    color: #8f8f8f;
+    text-align: center;
+}
+
+.footer-sep {
+    color: rgba(255, 255, 255, 0.22);
+}
+
+.footer-bottom a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.footer-bottom a:hover {
+    color: var(--color-hot);
+}

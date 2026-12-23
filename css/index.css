@@ -1,0 +1,358 @@
+/* ==========================================================================
+   INDEX.CSS — Estilos exclusivos da Página Inicial (pages/index.html)
+   Projeto: Leão Sistemas
+   ========================================================================== */
+
+/* 1. Hero principal */
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    color: #ffffff;
+    background: #090506 url("../assets/images/hero-leao.png") center right /
+        cover no-repeat;
+    position: relative;
+    isolation: isolate;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        90deg,
+        rgba(8, 3, 5, 0.96) 0%,
+        rgba(11, 3, 5, 0.91) 42%,
+        rgba(11, 3, 5, 0.45) 75%,
+        rgba(8, 3, 5, 0.08) 100%
+    );
+}
+
+.hero-copy {
+    max-width: 660px;
+    padding: 30px 0;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #e9b8bf;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.eyebrow::before {
+    content: "";
+    display: inline-block;
+    width: 24px;
+    height: 2px;
+    background-color: var(--color-hot);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5.2vw, 64px);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -1.5px;
+    margin: 18px 0 20px;
+}
+
+.hero h1 span,
+.heading span {
+    color: var(--color-hot);
+}
+
+.intro {
+    max-width: 620px;
+    color: #e2dadd;
+    font-size: 15px;
+    line-height: 1.75;
+    text-align: justify;
+    text-indent: 2.2em;
+    margin-bottom: 0;
+}
+
+/* 2. Faixa de confiança (Trust bar) */
+.trust {
+    background-color: #0c090a;
+    color: #ffffff;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.trust-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 22px 0;
+}
+
+.trust-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 4px 16px;
+    border-right: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.trust-item:first-child {
+    padding-left: 0;
+}
+
+.trust-item:last-child {
+    border-right: 0;
+    padding-right: 0;
+}
+
+.trust-icon {
+    color: var(--color-hot);
+    font-size: 26px;
+    line-height: 1;
+}
+
+.trust strong {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.trust small {
+    font-size: 10.5px;
+    color: #aaaaaa;
+}
+
+/* 3. Estrutura base das seções de conteúdo */
+section.content {
+    padding: 42px 0;
+}
+
+.kicker {
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--color-red);
+    margin-bottom: 12px;
+}
+
+.heading {
+    font-size: clamp(28px, 3.6vw, 44px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -1px;
+    margin-bottom: 16px;
+    color: var(--color-black);
+}
+
+.lead {
+    font-size: 14.5px;
+    color: var(--color-text-muted);
+    line-height: 1.8;
+    max-width: 640px;
+}
+
+/* 4. Soluções em destaque */
+.solutions {
+    background-color: var(--color-bg-alt);
+    padding: 42px 0;
+}
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 35px;
+    margin-bottom: 36px;
+}
+
+.section-head .heading {
+    margin-bottom: 0;
+}
+
+.section-head .lead {
+    max-width: 440px;
+    margin-bottom: 0;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.card {
+    background-color: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 26px 22px;
+    min-height: 220px;
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.03);
+    transition:
+        transform var(--transition-fast),
+        box-shadow var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(160, 16, 39, 0.25);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.07);
+}
+
+.ico {
+    font-size: 28px;
+    line-height: 1;
+    color: var(--color-red);
+    margin-bottom: 16px;
+}
+
+.card h3 {
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.35;
+    margin-bottom: 9px;
+    color: var(--color-black);
+}
+
+.card p {
+    font-size: 12.5px;
+    color: #707070;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* 5. Listas com marcador ✓ (Valores e Resumo de Mercados) */
+.checks {
+    padding: 0;
+    margin: 26px 0 0;
+    list-style: none;
+    display: grid;
+    gap: 12px;
+}
+
+.checks li {
+    position: relative;
+    padding-left: 24px;
+    font-size: 14px;
+    color: #3a3a3a;
+    line-height: 1.65;
+}
+
+.checks li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--color-red);
+    font-weight: 700;
+}
+
+.checks li strong {
+    font-weight: 700;
+    color: var(--color-black);
+}
+
+.checks--valores {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 32px;
+}
+
+.checks--mercados {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 32px;
+}
+
+/* 6. Seção escura — Diferenciais */
+.dark {
+    background-color: var(--color-dark-surface);
+    color: #ffffff;
+}
+
+.dark .kicker {
+    color: #e9b8bf;
+}
+
+.dark .heading {
+    color: #ffffff;
+}
+
+.dark .lead {
+    color: #bbbbbb;
+}
+
+.diffs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 38px;
+}
+
+.diff {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 22px;
+}
+
+.diff small {
+    display: block;
+    font-size: 11px;
+    color: #f04455;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.diff h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 10px 0;
+    color: #ffffff;
+}
+
+.diff p {
+    font-size: 12.5px;
+    color: #aaaaaa;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* 7. Chamada final para contato */
+.contact-section {
+    background-color: var(--color-bg-alt);
+}
+
+.contact-box {
+    background: linear-gradient(110deg, #171011 0%, #4a0813 72%, #790b1c 100%);
+    color: #ffffff;
+    border-radius: var(--radius-lg);
+    padding: 46px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.contact-box h2 {
+    font-size: clamp(24px, 3vw, 36px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.contact-box p {
+    font-size: 13.5px;
+    color: #dddddd;
+    margin-bottom: 0;
+}
+
+.contact-box .btn {
+    background-color: #ffffff;
+    color: var(--color-red);
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.contact-box .btn:hover {
+    background-color: var(--color-bg-alt);
+    color: var(--color-black);
+}

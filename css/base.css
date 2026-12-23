@@ -1,0 +1,150 @@
+/* ==========================================================================
+   BASE.CSS — Fundação visual, tipografia, tokens e classes utilitárias
+   Projeto: Leão Sistemas
+   ========================================================================== */
+
+/* 1. Tipografia local (caminhos relativos à pasta css/) */
+@font-face {
+    font-family: "Gotham";
+    src: url("../assets/fonts/GOTHAM-LIGHT.TTF") format("truetype");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Gotham";
+    src: url("../assets/fonts/GOTHAM-MEDIUM.TTF") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Gotham";
+    src: url("../assets/fonts/GOTHAM-BOLD.TTF") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* 2. Tokens de design (cores, tipografia, layout e espaçamentos) */
+:root {
+    /* Paleta da marca */
+    --color-red: #a01027;
+    --color-hot: #e3182d;
+    --color-black: #080607;
+    --color-dark-surface: #0b0809;
+    --color-gray: #c0bebd;
+
+    /* Superfícies e texto */
+    --color-bg: #ffffff;
+    --color-bg-alt: #f7f7f7;
+    --color-text: #222222;
+    --color-text-muted: #666666;
+    --color-border: #eeeeee;
+
+    /* Tipografia */
+    --font-primary: "Gotham", Arial, Helvetica, sans-serif;
+
+    /* Dimensões e ritmo */
+    --header-height: 120px;
+    --container-max: 1160px;
+    --container-gutter: 44px;
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --transition-fast: 0.2s ease;
+}
+
+/* 3. Reset e padrões globais */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--header-height);
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-primary);
+    font-weight: 300;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol {
+    margin-top: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 2px solid var(--color-hot);
+    outline-offset: 3px;
+}
+
+/* 4. Contêiner central compartilhado */
+.wrap {
+    width: min(var(--container-max), calc(100% - var(--container-gutter)));
+    margin-inline: auto;
+}
+
+/* 5. Componentes base reutilizáveis entre páginas */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-hot);
+    color: #ffffff;
+    padding: 12px 20px;
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition:
+        background-color var(--transition-fast),
+        transform var(--transition-fast);
+}
+
+.btn:hover {
+    background-color: var(--color-red);
+    transform: translateY(-1px);
+}
+
+.btn.secondary {
+    background-color: transparent;
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+.btn.secondary:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-color: #ffffff;
+}
