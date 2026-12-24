@@ -1,0 +1,349 @@
+/* ==========================================================================
+   SUPORTE.CSS — Estilos exclusivos da página de Suporte & Teste de Sistemas
+   Projeto: Leão Sistemas
+   ========================================================================== */
+
+.support-page {
+    background-color: #0c090a;
+    color: #f5f5f5;
+}
+
+.support-page .container {
+    margin-inline: auto;
+    padding-inline: clamp(24px, 4vw, 56px);
+    box-sizing: border-box;
+}
+
+/* Hero com arte do leão e circuitos */
+.support-hero {
+    position: relative;
+    min-height: 280px;
+    padding: 72px 0;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(
+            90deg,
+            #0c090a 0%,
+            rgba(12, 9, 10, 0.92) 48%,
+            rgba(12, 9, 10, 0.25) 100%
+        ),
+        url("../assets/images/hero-leao.png") right center / auto 105% no-repeat,
+        #0c090a;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    text-align: center;
+}
+
+.support-hero-content {
+    max-width: 780px;
+}
+
+.support-hero h1 {
+    font-size: clamp(2rem, 3.6vw, 3rem);
+    line-height: 1.15;
+    margin: 10px 0 14px;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.support-hero h1 span,
+.panel-head h2 span {
+    color: var(--color-red);
+}
+
+.support-subtitle {
+    font-size: 1rem;
+    line-height: 1.65;
+    color: rgba(255, 255, 255, 0.82);
+    max-width: 60ch;
+    margin-inline: auto;
+}
+
+/* Seção principal em 2 colunas */
+.support-page section.content.support-main {
+    padding-top: 48px;
+    padding-bottom: 64px;
+}
+
+.support-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    align-items: stretch;
+}
+
+.support-panel {
+    display: flex;
+    flex-direction: column;
+    background-color: #130f11;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 14px;
+    padding: 32px;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+    box-sizing: border-box;
+}
+
+.panel-head {
+    margin-bottom: 24px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.panel-head h2 {
+    font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+    margin: 6px 0 8px;
+    color: #ffffff;
+}
+
+.panel-head p {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.72);
+    line-height: 1.55;
+}
+
+/* Formulário de Chamado */
+.ticket-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 11px 14px;
+    font-family: inherit;
+    font-size: 14px;
+    color: #ffffff;
+    background-color: #1a1417;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 8px;
+    outline: none;
+    box-sizing: border-box;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: rgba(255, 255, 255, 0.42);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--color-red);
+    box-shadow: 0 0 0 3px rgba(196, 22, 28, 0.22);
+}
+
+.form-group select option {
+    background-color: #1a1417;
+    color: #ffffff;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 104px;
+}
+
+.btn-submit {
+    margin-top: 4px;
+    width: 100%;
+    padding: 13px 20px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #ffffff;
+    background-color: var(--color-red);
+    border: 1px solid var(--color-red);
+    border-radius: 8px;
+    cursor: pointer;
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.btn-submit:hover {
+    background-color: #a31116;
+    transform: translateY(-2px);
+}
+
+.form-feedback {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #4ade80;
+    min-height: 18px;
+}
+
+.support-hours {
+    font-size: 12.5px;
+    color: rgba(255, 255, 255, 0.62);
+    text-align: center;
+    padding-top: 6px;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.support-hours a {
+    color: rgba(255, 255, 255, 0.86);
+    text-decoration: none;
+}
+
+.support-hours a:hover {
+    color: var(--color-red);
+}
+
+/* Painel de Testes & Diagnóstico */
+.diagnostics-list {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+}
+
+.diag-card {
+    padding: 18px 20px;
+    background-color: #181315;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 10px;
+    transition: border-color 0.2s ease;
+}
+
+.diag-card:hover {
+    border-color: rgba(196, 22, 28, 0.55);
+}
+
+.diag-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+}
+
+.diag-top h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+}
+
+.diag-card p {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.72);
+    margin: 0 0 14px;
+    line-height: 1.5;
+}
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+}
+
+.status-online {
+    background-color: rgba(34, 197, 94, 0.14);
+    color: #4ade80;
+    border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.status-online .status-dot {
+    background-color: #4ade80;
+}
+
+.status-testing {
+    background-color: rgba(250, 204, 21, 0.14);
+    color: #facc15;
+    border: 1px solid rgba(250, 204, 21, 0.3);
+}
+
+.status-testing .status-dot {
+    background-color: #facc15;
+}
+
+.btn-test {
+    padding: 8px 14px;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 6px;
+    cursor: pointer;
+    transition:
+        border-color 0.2s ease,
+        background-color 0.2s ease;
+}
+
+.btn-test:hover:not(:disabled) {
+    border-color: var(--color-red);
+    background-color: var(--color-red);
+}
+
+.btn-test:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
+
+/* Responsividade */
+@media (max-width: 960px) {
+    .support-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 720px) {
+    .support-hero {
+        min-height: 230px;
+        padding: 52px 0 44px;
+        background:
+            linear-gradient(
+                180deg,
+                rgba(12, 9, 10, 0.88) 0%,
+                rgba(12, 9, 10, 0.95) 100%
+            ),
+            url("../assets/images/hero-leao.png") 78% 20% / cover no-repeat,
+            #0c090a;
+    }
+
+    .support-page .container {
+        padding-inline: 20px;
+    }
+
+    .support-panel {
+        padding: 24px 20px;
+    }
+}
