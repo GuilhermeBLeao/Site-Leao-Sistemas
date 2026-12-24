@@ -11,7 +11,9 @@ html {
 /* 1. Telas médias / tablets em paisagem (até 1024px) */
 @media (max-width: 1024px) {
     .lembrete-ficticio {
-        display: none;
+        max-width: 210px;
+        padding: 6px 10px;
+        font-size: 10.5px;
     }
 
     .links {
@@ -72,6 +74,14 @@ html {
         --header-height: 76px;
     }
 
+    html {
+        scroll-padding-top: calc(var(--header-height) + 34px);
+    }
+
+    main {
+        padding-top: 32px;
+    }
+
     .logo img {
         width: 175px;
     }
@@ -82,6 +92,23 @@ html {
 
     .contact-link {
         display: none;
+    }
+
+    .lembrete-ficticio {
+        display: block;
+        position: absolute;
+        top: var(--header-height);
+        left: 0;
+        right: 0;
+        z-index: 99;
+        max-width: none;
+        border-left: 0;
+        border-bottom: 2px solid var(--color-red);
+        border-radius: 0;
+        padding: 6px 16px;
+        font-size: 11px;
+        line-height: 1.35;
+        text-align: center;
     }
 
     .links {
