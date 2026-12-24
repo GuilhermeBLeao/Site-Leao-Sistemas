@@ -8,6 +8,7 @@ async function loadFragment(selector, url, fallbackHtml = "") {
             throw new Error(`Erro ${response.status} ao carregar ${url}`);
         }
         target.innerHTML = await response.text();
+        normalizeFragmentPaths(target);
         return true;
     } catch (error) {
         console.error(error);
@@ -16,6 +17,25 @@ async function loadFragment(selector, url, fallbackHtml = "") {
         }
         return false;
     }
+}
+
+const layoutScriptUrl = document.currentScript
+    ? new URL(document.currentScript.src)
+    : new URL("./js/layout.js", document.baseURI);
+const siteBaseUrl = new URL("../", layoutScriptUrl);
+
+function normalizeFragmentPaths(target) {
+    target.querySelectorAll("[href], [src]").forEach((element) => {
+        for (const attribute of ["href", "src"]) {
+            const value = element.getAttribute(attribute);
+            if (value && value.startsWith("/")) {
+                element.setAttribute(
+                    attribute,
+                    new URL(value.slice(1), siteBaseUrl).href,
+                );
+            }
+        }
+    });
 }
 
 function initHeaderMenu() {
@@ -34,16 +54,19 @@ function initHeaderMenu() {
 }
 
 document.addEventListener("DOMContentLoaded", async () => {
+    const indexUrl = new URL("index.html", siteBaseUrl).href;
+    const pagesBaseUrl = new URL("pages/", siteBaseUrl);
+
     const headerFallback = `
     <header>
       <div class="wrap nav">
-        <a class="logo" href="./index.html">Leão Sistemas</a>
+        <a class="logo" href="${indexUrl}">Leão Sistemas</a>
         <nav class="links">
-          <a href="./sobreNos.html">Sobre Nós</a>
-          <a href="./produtosServicos.html">Produtos e Serviços</a>
-          <a href="./suporte.html">Suporte</a>
-          <a href="./sobreFundador.html">Sobre o Fundador</a>
-          <a href="./faleConosco.html">Fale Conosco</a>
+          <a href="${new URL("sobreNos.html", pagesBaseUrl).href}">Sobre Nós</a>
+          <a href="${new URL("produtosServicos.html", pagesBaseUrl).href}">Produtos e Serviços</a>
+          <a href="${new URL("suporte.html", pagesBaseUrl).href}">Suporte</a>
+          <a href="${new URL("sobreFundador.html", pagesBaseUrl).href}">Sobre o Fundador</a>
+          <a href="${new URL("faleConosco.html", pagesBaseUrl).href}">Fale Conosco</a>
         </nav>
       </div>
     </header>
@@ -59,7 +82,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     const headerLoaded = await loadFragment(
         "#site-header",
-        "./fragments/header.html",
+        new URL("pages/fragments/header.html", siteBaseUrl).href,
         headerFallback,
     );
 
@@ -69,7 +92,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     await loadFragment(
         "#site-footer",
-        "./fragments/footer.html",
+        new URL("pages/fragments/footer.html", siteBaseUrl).href,
         footerFallback,
     );
 });
