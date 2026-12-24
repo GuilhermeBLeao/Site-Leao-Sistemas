@@ -94,6 +94,19 @@ html {
         display: none;
     }
 
+    .support-hero {
+        min-height: 230px;
+        padding: 52px 0 44px;
+        background:
+            linear-gradient(
+                180deg,
+                rgba(12, 9, 10, 0.88) 0%,
+                rgba(12, 9, 10, 0.95) 100%
+            ),
+            url("../assets/images/hero-leao.png") 78% 20% / cover no-repeat,
+            #0c090a;
+    }
+
     .lembrete-ficticio {
         display: block;
         position: absolute;

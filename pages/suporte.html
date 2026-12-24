@@ -1,29 +1,249 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-br">
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <meta name="author" content="Guilherme B. Leão" />
-        <meta
-            name="description"
-            content="Desenvolvimento de um site para a Leão Sistemas como exercício e estudo."
-        />
-        <title>Suporte — Leão Sistemas</title>
+        <title>Suporte &amp; Leão Sistemas</title>
         <link rel="stylesheet" href="../css/base.css" />
-        <link rel="stylesheet" href="../css/images.css" />
         <link rel="stylesheet" href="../css/layout.css" />
-        <link rel="stylesheet" href="../css/index.css" />
+        <link rel="stylesheet" href="../css/images.css" />
+        <link rel="stylesheet" href="../css/support.css" />
         <link rel="stylesheet" href="../css/responsiveness.css" />
     </head>
     <body>
-        <!-- Cabeçalho -->
         <div id="site-header"></div>
-        <main>
-            <!-- Conteúdo da página -->
-            <h1>Suporte - Página a ser desenvolvida</h1>
+        <main class="support-page">
+            <!-- Hero -->
+            <section class="support-hero">
+                <div class="container support-hero-content">
+                    <span class="eyebrow">CENTRAL TÉCNICA</span>
+                    <h1>Suporte &amp; Teste de <span>Sistemas</span></h1>
+                    <p class="support-subtitle">
+                        Abra um chamado técnico ou realize testes básicos de
+                        conectividade e disponibilidade nos serviços da
+                        plataforma.
+                    </p>
+                </div>
+            </section>
+            <!-- Grid Principal: Formulário + Testes -->
+            <section class="content support-main">
+                <div class="container support-grid">
+                    <!-- Coluna Esquerda: Abertura de Chamado -->
+                    <article class="support-panel" id="abrir-chamado">
+                        <div class="panel-head">
+                            <span class="eyebrow">ABERTURA DE CHAMADO</span>
+                            <h2>Novo <span>Chamado</span></h2>
+                            <p>
+                                Preencha os dados abaixo para registrar sua
+                                solicitação.
+                            </p>
+                        </div>
+                        <form class="ticket-form" id="ticket-form">
+                            <div class="form-group">
+                                <label for="ticket-name">Nome Completo</label>
+                                <input
+                                    type="text"
+                                    id="ticket-name"
+                                    name="name"
+                                    placeholder="Seu nome"
+                                    required
+                                />
+                            </div>
+                            <div class="form-group">
+                                <label for="ticket-email"
+                                    >E-mail de contato</label
+                                >
+                                <input
+                                    type="email"
+                                    id="ticket-email"
+                                    name="email"
+                                    placeholder="seu.email@exemplo.com"
+                                    required
+                                />
+                            </div>
+                            <div class="form-group">
+                                <label for="ticket-system"
+                                    >Sistema / Serviço</label
+                                >
+                                <select
+                                    id="ticket-system"
+                                    name="system"
+                                    required
+                                >
+                                    <option value="" disabled selected>
+                                        Selecione o sistema afetado...
+                                    </option>
+                                    <option value="gestao-escolar">
+                                        Sistema de Gestão Escolar
+                                    </option>
+                                    <option value="restaurante-web">
+                                        Restaurante WEB
+                                    </option>
+                                    <option value="infraestrutura">
+                                        Infraestrutura de TI / Redes
+                                    </option>
+                                    <option value="outro">Outro(s)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="ticket-type"
+                                    >Tipo de Solicitação</label
+                                >
+                                <select id="ticket-type" name="type" required>
+                                    <option value="problema">
+                                        Problema Técnico / Erro
+                                    </option>
+                                    <option value="duvida">Dúvida</option>
+                                    <option value="sugestao">
+                                        Sugestão de Melhoria
+                                    </option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="ticket-subject">Assunto</label>
+                                <input
+                                    type="text"
+                                    id="ticket-subject"
+                                    name="subject"
+                                    placeholder="Título resumido do problema"
+                                    required
+                                />
+                            </div>
+                            <div class="form-group">
+                                <label for="ticket-description"
+                                    >Descrição Detalhada</label
+                                >
+                                <textarea
+                                    id="ticket-description"
+                                    name="description"
+                                    rows="4"
+                                    placeholder="Descreva o que está ocorrendo..."
+                                    required
+                                ></textarea>
+                            </div>
+                            <button type="submit" class="btn-submit">
+                                Enviar chamado
+                            </button>
+                            <p
+                                class="form-feedback"
+                                id="ticket-feedback"
+                                role="status"
+                                aria-live="polite"
+                            ></p>
+                            <p class="support-hours">
+                                Horário de atendimento: Segunda a Sexta,
+                                08h00min às 18h00min
+                            </p>
+                        </form>
+                    </article>
+                    <!-- Coluna Direita: Testes Básicos de Sistema -->
+                    <article class="support-panel">
+                        <div class="panel-head">
+                            <span class="eyebrow"
+                                >TESTES BÁSICOS DE SISTEMA</span
+                            >
+                            <h2>
+                                Diagnóstico &amp; <span>Testes Rápidos</span>
+                            </h2>
+                            <p>
+                                Verifique a conectividade e o status dos
+                                serviços em tempo real.
+                            </p>
+                        </div>
+                        <div class="diagnostics-list">
+                            <div class="diag-card" data-service="db-api">
+                                <div class="diag-top">
+                                    <h3>Banco de Dados &amp; API</h3>
+                                    <span class="status-badge status-online"
+                                        ><span class="status-dot"></span
+                                        ><span class="status-text"
+                                            >ONLINE &bull; 24ms</span
+                                        ></span
+                                    >
+                                </div>
+                                <p>
+                                    Verificar latência e conexão com banco de
+                                    dados central.
+                                </p>
+                                <button type="button" class="btn-test">
+                                    Testar Conexão
+                                </button>
+                            </div>
+                            <div
+                                class="diag-card"
+                                data-service="gestao-escolar"
+                            >
+                                <div class="diag-top">
+                                    <h3>Sistema de Gestão Escolar</h3>
+                                    <span class="status-badge status-online">
+                                        <span class="status-dot"></span>
+                                        <span class="status-text">ONLINE</span>
+                                    </span>
+                                </div>
+                                <p>
+                                    Módulo acadêmico e autenticação de usuários.
+                                </p>
+                                <button type="button" class="btn-test">
+                                    Testar Módulo
+                                </button>
+                            </div>
+                            <div
+                                class="diag-card"
+                                data-service="restaurante-web"
+                            >
+                                <div class="diag-top">
+                                    <h3>Restaurante WEB &amp; Comandas</h3>
+                                    <span class="status-badge status-online">
+                                        <span class="status-dot"></span>
+                                        <span class="status-text">ONLINE</span>
+                                    </span>
+                                </div>
+                                <p>Módulo de pedidos e impressão remota.</p>
+                                <button type="button" class="btn-test">
+                                    Testar Módulo
+                                </button>
+                            </div>
+                            <div class="diag-card" data-service="infra-ad">
+                                <div class="diag-top">
+                                    <h3>Servidor de Infraestrutura (AD/DNS)</h3>
+                                    <span class="status-badge status-online">
+                                        <span class="status-dot"></span>
+                                        <span class="status-text">ONLINE</span>
+                                    </span>
+                                </div>
+                                <p>
+                                    Autenticação de rede e diretório
+                                    corporativo.
+                                </p>
+                                <button type="button" class="btn-test">
+                                    Testar Conexão
+                                </button>
+                            </div>
+                            <div class="diag-card" data-service="ping-geral">
+                                <div class="diag-top">
+                                    <h3>Teste de Ping / Rede Geral</h3>
+                                    <span class="status-badge status-online">
+                                        <span class="status-dot"></span>
+                                        <span class="status-text"
+                                            >ESTÁVEL &bull; 18ms</span
+                                        >
+                                    </span>
+                                </div>
+                                <p>
+                                    Verificar latência atual do seu navegador ao
+                                    servidor.
+                                </p>
+                                <button type="button" class="btn-test">
+                                    Testar Ping
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
         </main>
-        <!-- Rodapé -->
         <div id="site-footer"></div>
         <script src="../js/layout.js"></script>
+        <script src="../js/suporte.js"></script>
     </body>
 </html>
