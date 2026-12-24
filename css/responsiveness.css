@@ -125,6 +125,7 @@ html {
         align-items: flex-start;
         gap: 14px;
         font-size: 14px;
+        z-index: 100;
     }
 
     .links.open {
@@ -173,6 +174,15 @@ html {
     /* Seções de conteúdo */
     section.content {
         padding: 64px 0;
+    }
+
+    .founder-page section.content.founder-section {
+        padding-top: 18px;
+        padding-bottom: 18px;
+    }
+
+    .founder-page .section-head.founder-section-head {
+        margin-bottom: 8px;
     }
 
     .section-head {
