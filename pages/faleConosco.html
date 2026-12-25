@@ -1,29 +1,237 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-br">
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <meta name="author" content="Guilherme B. Leão" />
-        <meta
-            name="description"
-            content="Desenvolvimento de um site para a Leão Sistemas como exercício e estudo."
-        />
-        <title>Fale Conosco — Leão Sistemas</title>
+        <title>Contato — Leão Sistemas</title>
         <link rel="stylesheet" href="../css/base.css" />
-        <link rel="stylesheet" href="../css/images.css" />
         <link rel="stylesheet" href="../css/layout.css" />
-        <link rel="stylesheet" href="../css/index.css" />
+        <link rel="stylesheet" href="../css/images.css" />
+        <link rel="stylesheet" href="../css/contato.css" />
         <link rel="stylesheet" href="../css/responsiveness.css" />
     </head>
     <body>
-        <!-- Cabeçalho -->
         <div id="site-header"></div>
-        <main>
-            <!-- Conteúdo da página -->
-            <h1>Fale conosco - Página a ser desenvolvida</h1>
+        <main class="contact-page">
+            <!-- Hero -->
+            <section class="contact-hero">
+                <div class="container contact-hero-content">
+                    <span class="eyebrow">ENTRE EM CONTATO</span>
+                    <h1>Vamos <span>Conversar?</span></h1>
+                    <p class="contact-subtitle">
+                        Tem alguma dúvida, projeto ou proposta? Envie uma
+                        mensagem e responderemos em breve.
+                    </p>
+                </div>
+            </section>
+            <!-- Grid Principal: Informações + Formulário -->
+            <section class="content contact-main">
+                <div class="container contact-grid">
+                    <!-- Coluna Esquerda: Informações de Contato -->
+                    <article class="contact-panel">
+                        <div class="panel-head">
+                            <span class="eyebrow">CANAIS DIRETOS</span>
+                            <h2>Informações de <span>Contato</span></h2>
+                            <p>
+                                Escolha o canal mais conveniente ou envie uma
+                                mensagem pelo formulário ao lado.
+                            </p>
+                        </div>
+                        <div class="info-list">
+                            <div class="info-card">
+                                <div class="info-icon" aria-hidden="true">
+                                    &#9993;
+                                </div>
+                                <div class="info-body">
+                                    <h3>E-mails Oficiais</h3>
+                                    <p>
+                                        contato@leaosistemas.com<br />
+                                        suporte@leaosistemas.com
+                                    </p>
+                                    <small
+                                        >Resposta em até 24h úteis
+                                        (simulado)</small
+                                    >
+                                </div>
+                            </div>
+                            <div class="info-card">
+                                <div class="info-icon" aria-hidden="true">
+                                    &#9906;
+                                </div>
+                                <div class="info-body">
+                                    <h3>Localização</h3>
+                                    <p>Curitibanos, Santa Catarina - Brasil</p>
+                                    <small
+                                        >Atendimento remoto e presencial</small
+                                    >
+                                </div>
+                            </div>
+                            <div class="info-card">
+                                <div class="info-icon" aria-hidden="true">
+                                    &#9201;
+                                </div>
+                                <div class="info-body">
+                                    <h3>Horário de Atendimento</h3>
+                                    <p>Segunda a Sexta, das 08:00 às 18:00</p>
+                                    <small
+                                        >Fuso horário: Brasília (UTC-3)</small
+                                    >
+                                </div>
+                            </div>
+                            <div class="info-card">
+                                <div class="info-icon" aria-hidden="true">
+                                    &#128187;
+                                </div>
+                                <div class="info-body">
+                                    <h3>Redes &amp; Portfólio</h3>
+                                    <p>
+                                        <a
+                                            href="https://www.linkedin.com/in/guilherme-leao-ti/"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            >LinkedIn</a
+                                        >
+                                        &bull;
+                                        <a
+                                            href="https://www.instagram.com/guilherme_bleao?igsh=dXBrYmlmb2h3cjN0&utm_source=qr"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            >Instagram</a
+                                        >
+                                        &bull;
+                                        <a
+                                            href="https://github.com/GuilhermeBLeao"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            >GitHub</a
+                                        >
+                                    </p>
+                                    <small
+                                        >Acompanhe os projetos de engenharia de
+                                        software e TI</small
+                                    >
+                                </div>
+                            </div>
+                            <!-- Mini-mapa estilizado de Curitibanos, SC -->
+                            <div class="map-box">
+                                <div class="map-header">
+                                    <span>Curitibanos, SC</span>
+                                    <span class="map-tag"
+                                        >Base Operacional</span
+                                    >
+                                </div>
+                                <div
+                                    class="map-visual"
+                                    role="img"
+                                    aria-label="Mapa ilustrativo de Curitibanos, Santa Catarina"
+                                >
+                                    <div class="map-grid-lines"></div>
+                                    <div class="map-pin">
+                                        <span class="pin-pulse"></span>
+                                        <span class="pin-core"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Coluna Direita: Formulário de Contato -->
+                    <article class="contact-panel" id="formulario-contato">
+                        <div class="panel-head">
+                            <span class="eyebrow">ENVIE SUA MENSAGEM</span>
+                            <h2>Formulário de <span>Contato</span></h2>
+                            <p>
+                                Preencha o formulário abaixo com os detalhes do
+                                seu contato.
+                            </p>
+                        </div>
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-group">
+                                <label for="contact-name">Nome Completo</label>
+                                <input
+                                    type="text"
+                                    id="contact-name"
+                                    name="name"
+                                    placeholder="Digite seu nome completo"
+                                    required
+                                />
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">E-mail</label>
+                                <input
+                                    type="email"
+                                    id="contact-email"
+                                    name="email"
+                                    placeholder="seu.email@exemplo.com"
+                                    required
+                                />
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-subject"
+                                    >Assunto / Motivo</label
+                                >
+                                <select
+                                    id="contact-subject"
+                                    name="subject"
+                                    required
+                                >
+                                    <option value="" disabled selected>
+                                        Selecione uma opção...
+                                    </option>
+                                    <option value="projeto">
+                                        Novo Projeto / Orçamento
+                                    </option>
+                                    <option value="duvida">Dúvida Geral</option>
+                                    <option value="parceria">
+                                        Parceria / Oportunidade
+                                    </option>
+                                    <option value="feedback">Feedback</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-message">Mensagem</label>
+                                <textarea
+                                    id="contact-message"
+                                    name="message"
+                                    rows="5"
+                                    placeholder="Escreva aqui detalhadamente sua mensagem..."
+                                    required
+                                ></textarea>
+                            </div>
+                            <label class="checkbox-group" for="contact-privacy">
+                                <input
+                                    type="checkbox"
+                                    id="contact-privacy"
+                                    name="privacy"
+                                    required
+                                />
+                                <span
+                                    >Aceito a
+                                    <a href="../assets/docs/Privacidade.pdf"
+                                        >política de privacidade</a
+                                    >
+                                    do site.</span
+                                >
+                            </label>
+                            <button type="submit" class="btn-submit">
+                                Enviar Mensagem
+                            </button>
+                            <div
+                                class="form-feedback"
+                                id="contact-feedback"
+                                role="status"
+                                aria-live="polite"
+                            ></div>
+                            <p class="portfolio-note">
+                                Sua mensagem será processada em ambiente de
+                                demonstração de portfólio.
+                            </p>
+                        </form>
+                    </article>
+                </div>
+            </section>
         </main>
-        <!-- Rodapé -->
         <div id="site-footer"></div>
         <script src="../js/layout.js"></script>
+        <script src="../js/contato.js"></script>
     </body>
 </html>
