@@ -1,0 +1,201 @@
+/* ==========================================================================
+   SOBRE-NOS.CSS — Estilos exclusivos da página Sobre Nós
+   Projeto: Leão Sistemas
+   ========================================================================== */
+.about-page {
+    background-color: #0c090a;
+    color: #f5f5f5;
+}
+
+.about-page .container {
+    margin-inline: auto;
+    padding-inline: clamp(24px, 4vw, 56px);
+    box-sizing: border-box;
+}
+
+/* Hero com Slogan */
+.about-hero {
+    position: relative;
+    min-height: 280px;
+    padding: 72px 0;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(
+            90deg,
+            #0c090a 0%,
+            rgba(12, 9, 10, 0.92) 48%,
+            rgba(12, 9, 10, 0.25) 100%
+        ),
+        url("../assets/images/hero-leao.png") right center / auto 105% no-repeat,
+        #0c090a;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    text-align: center;
+}
+
+.about-hero-content {
+    max-width: 780px;
+}
+
+.about-hero h1 {
+    font-size: clamp(2rem, 3.6vw, 3rem);
+    line-height: 1.15;
+    margin: 10px 0 14px;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.about-hero h1 span,
+.about-panel h2 span {
+    color: var(--color-red);
+}
+
+.about-slogan {
+    font-size: clamp(1.05rem, 1.8vw, 1.35rem);
+    font-weight: 500;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 54ch;
+    margin-inline: auto;
+}
+
+/* Seções */
+.about-page section.content {
+    padding-top: 48px;
+}
+
+.about-page section.content.about-mv {
+    padding-bottom: 64px;
+}
+
+.about-panel {
+    display: flex;
+    flex-direction: column;
+    background-color: #130f11;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 14px;
+    padding: 32px;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+    box-sizing: border-box;
+}
+
+.about-panel h2 {
+    font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+    margin: 8px 0 14px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.about-panel p {
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.82);
+    margin: 0 0 14px;
+}
+
+.about-panel p:last-child {
+    margin-bottom: 0;
+}
+
+.about-panel strong {
+    color: #ffffff;
+}
+
+/* Missão e Valores */
+.mv-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    align-items: stretch;
+}
+
+.mv-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.mv-index {
+    display: inline-block;
+    align-self: center;
+    width: fit-content;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--color-red);
+    padding: 4px 10px;
+    border-radius: 999px;
+    background-color: rgba(196, 22, 28, 0.14);
+    border: 1px solid rgba(196, 22, 28, 0.3);
+    margin-bottom: 6px;
+}
+
+/* Mantém o parágrafo de Missão centralizado horizontal e verticalmente */
+.mv-card > p {
+    /*text-align: center;*/
+    max-width: 44ch;
+    margin-inline: auto;
+    margin-block: 0;
+}
+
+/* Se quiser aplicar centralização vertical também no card de "Quem Somos" */
+.who-panel {
+    justify-content: center;
+    min-height: 220px;
+}
+
+.values-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 12px;
+}
+
+.values-list li {
+    padding: 12px 14px;
+    border-radius: 8px;
+    background-color: #181315;
+    border-left: 3px solid var(--color-red);
+    font-size: 14px;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.82);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Responsividade */
+@media (max-width: 960px) {
+    .mv-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mv-card {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 720px) {
+    .about-hero {
+        min-height: 230px;
+        padding: 52px 0 44px;
+        background:
+            linear-gradient(
+                180deg,
+                rgba(12, 9, 10, 0.88) 0%,
+                rgba(12, 9, 10, 0.95) 100%
+            ),
+            url("../assets/images/hero-leao.png") 78% 20% / cover no-repeat,
+            #0c090a;
+    }
+
+    .about-page .container {
+        padding-inline: 20px;
+    }
+
+    .about-panel {
+        padding: 24px 20px;
+    }
+}
