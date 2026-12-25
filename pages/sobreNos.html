@@ -1,29 +1,95 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-br">
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <meta name="author" content="Guilherme B. Leão" />
-        <meta
-            name="description"
-            content="Desenvolvimento de um site para a Leão Sistemas como exercício e estudo."
-        />
         <title>Sobre Nós — Leão Sistemas</title>
         <link rel="stylesheet" href="../css/base.css" />
-        <link rel="stylesheet" href="../css/images.css" />
         <link rel="stylesheet" href="../css/layout.css" />
-        <link rel="stylesheet" href="../css/index.css" />
+        <link rel="stylesheet" href="../css/images.css" />
+        <link rel="stylesheet" href="../css/sobre-nos.css" />
         <link rel="stylesheet" href="../css/responsiveness.css" />
     </head>
     <body>
-        <!-- Cabeçalho -->
         <div id="site-header"></div>
-        <main>
-            <!-- Conteúdo da página -->
-            <h1>Sobre Nós - Página a ser desenvolvida</h1>
+
+        <main class="about-page">
+            <!-- Hero com Slogan -->
+            <section class="about-hero">
+                <div class="container about-hero-content">
+                    <span class="eyebrow">SOBRE NÓS</span>
+                    <h1>Sobre a <span>Leão Sistemas</span></h1>
+                    <p class="about-slogan">
+                        &ldquo;Força, precisão e estabilidade em cada linha de
+                        código.&rdquo;
+                    </p>
+                </div>
+            </section>
+
+            <!-- Quem Somos -->
+            <section class="content about-who">
+                <div class="container">
+                    <article class="about-panel who-panel">
+                        <h2>Quem <span>Somos</span></h2>
+                        <p>
+                            A <strong>Leão Sistemas</strong> é uma marca de
+                            desenvolvimento de software e infraestrutura de TI
+                            construída com foco em clareza técnica,
+                            confiabilidade e evolução contínua.
+                        </p>
+                        <p>
+                            Este espaço representa um ambiente de estudo e
+                            demonstração de portfólio, reunindo identidade
+                            visual, organização de código e boas práticas de
+                            engenharia.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Missão e Valores -->
+            <section class="content about-mv">
+                <div class="container mv-grid">
+                    <article class="about-panel mv-card">
+                        <span class="mv-index">01</span>
+                        <h2>Nossa <span>Missão</span></h2>
+                        <p>
+                            Criar soluções digitais e estruturas técnicas
+                            seguras, acessíveis e fáceis de manter, entregando
+                            experiências consistentes em cada etapa.
+                        </p>
+                    </article>
+
+                    <article class="about-panel mv-card">
+                        <span class="mv-index">02</span>
+                        <h2>Nossos <span>Valores</span></h2>
+                        <ul class="values-list">
+                            <li>
+                                <strong>Clareza e Honestidade:</strong>
+                                comunicação direta e transparência em todas as
+                                interações.
+                            </li>
+                            <li>
+                                <strong>Qualidade Técnica:</strong> atenção a
+                                detalhes, desempenho e organização do código.
+                            </li>
+                            <li>
+                                <strong>Evolução Contínua:</strong> aprendizado
+                                constante e adaptação responsável.
+                            </li>
+                            <li>
+                                <strong>Respeito e Compromisso:</strong>
+                                responsabilidade com prazos, pessoas e
+                                privacidade.
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
         </main>
-        <!-- Rodapé -->
+
         <div id="site-footer"></div>
+
         <script src="../js/layout.js"></script>
     </body>
 </html>
