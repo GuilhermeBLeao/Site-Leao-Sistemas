@@ -3,26 +3,288 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <meta name="author" content="Guilherme B. Leão" />
-        <meta
-            name="description"
-            content="Desenvolvimento de um site para a Leão Sistemas como exercício e estudo."
-        />
-        <title>Produtos e Serviços — Leão Sistemas</title>
+        <title>Produtos &amp; Serviços - Leão Sistemas</title>
         <link rel="stylesheet" href="../css/base.css" />
-        <link rel="stylesheet" href="../css/images.css" />
         <link rel="stylesheet" href="../css/layout.css" />
-        <link rel="stylesheet" href="../css/index.css" />
+        <link rel="stylesheet" href="../css/images.css" />
+        <link rel="stylesheet" href="../css/produtosServicos.css" />
         <link rel="stylesheet" href="../css/responsiveness.css" />
     </head>
     <body>
-        <!-- Cabeçalho -->
         <div id="site-header"></div>
-        <main>
-            <h1>Produtos e Serviços - Página a ser desenvolvida</h1>
+        <main class="catalog-page">
+            <!-- Hero -->
+            <section class="catalog-hero">
+                <div class="container catalog-hero-content">
+                    <span class="eyebrow">PORTFÓLIO TÉCNICO</span>
+                    <h1>Produtos &amp; <span>Serviços</span></h1>
+                    <p class="catalog-subtitle">
+                        Sistemas proprietários desenvolvidos em ambiente de
+                        estudo e serviços especializados em arquitetura web,
+                        banco de dados e infraestrutura de TI.
+                    </p>
+                </div>
+            </section>
+            <!-- Barra de Filtro -->
+            <section class="content catalog-main">
+                <div class="container">
+                    <div
+                        class="filter-bar"
+                        role="tablist"
+                        aria-label="Filtrar catálogo"
+                    >
+                        <button
+                            type="button"
+                            class="filter-btn is-active"
+                            data-filter="all"
+                        >
+                            Todos
+                        </button>
+                        <button
+                            type="button"
+                            class="filter-btn"
+                            data-filter="produto"
+                        >
+                            Produtos &amp; Sistemas
+                        </button>
+                        <button
+                            type="button"
+                            class="filter-btn"
+                            data-filter="servico"
+                        >
+                            Serviços de TI
+                        </button>
+                    </div>
+                    <!-- Seção 1: Produtos & Sistemas -->
+                    <div class="catalog-block" data-section="produto">
+                        <div class="block-head">
+                            <span class="eyebrow">SISTEMAS DESENVOLVIDOS</span>
+                            <h2>Produtos &amp; <span>Plataformas</span></h2>
+                        </div>
+                        <div class="cards-grid">
+                            <article
+                                class="catalog-card"
+                                data-category="produto"
+                            >
+                                <div class="card-top">
+                                    <span class="card-badge badge-product"
+                                        >Sistema Web</span
+                                    >
+                                    <span class="card-status"
+                                        >Ativo &bull; Demo</span
+                                    >
+                                </div>
+                                <h3>Sistema de Gestão Escolar</h3>
+                                <p>
+                                    Plataforma acadêmica completa com controle
+                                    de notas, frequência, perfis de acesso
+                                    (docentes, alunos, responsáveis, secretaria
+                                    e equipe pedagógica), justificativa de
+                                    faltas e exportação de boletins em PDF.
+                                </p>
+                                <ul class="tech-tags">
+                                    <li>Java / Jakarta EE</li>
+                                    <li>Thymeleaf</li>
+                                    <li>MySQL</li>
+                                </ul>
+                                <div class="card-actions">
+                                    <a
+                                        href="faleConosco.html"
+                                        class="btn-card-primary"
+                                        >Solicitar Demonstração</a
+                                    >
+                                    <a
+                                        href="suporte.html"
+                                        class="btn-card-ghost"
+                                        >Status</a
+                                    >
+                                </div>
+                            </article>
+                            <article
+                                class="catalog-card"
+                                data-category="produto"
+                            >
+                                <div class="card-top">
+                                    <span class="card-badge badge-product"
+                                        >Sistema Web</span
+                                    >
+                                    <span class="card-status"
+                                        >Ativo &bull; Demo</span
+                                    >
+                                </div>
+                                <h3>Restaurante WEB &amp; Comandas</h3>
+                                <p>
+                                    Gestão operacional para bares e restaurantes
+                                    com abertura de mesas, controle de pedidos e
+                                    comandas, fechamento de contas, pagamentos e
+                                    reservas em tempo real.
+                                </p>
+                                <ul class="tech-tags">
+                                    <li>Java Servlets</li>
+                                    <li>Apache Tomcat</li>
+                                    <li>FireBase Firestore</li>
+                                </ul>
+                                <div class="card-actions">
+                                    <a
+                                        href="faleConosco.html"
+                                        class="btn-card-primary"
+                                        >Solicitar Demonstração</a
+                                    >
+                                    <a
+                                        href="suporte.html"
+                                        class="btn-card-ghost"
+                                        >Status</a
+                                    >
+                                </div>
+                            </article>
+                            <article
+                                class="catalog-card"
+                                data-category="produto"
+                            >
+                                <div class="card-top">
+                                    <span class="card-badge badge-product"
+                                        >Portal &amp; Central</span
+                                    >
+                                    <span class="card-status">Em Evoluçao</span>
+                                </div>
+                                <h3>
+                                    Portal Leão Sistemas &amp; Central Técnica
+                                </h3>
+                                <p>
+                                    Ecossistema institucional com abertura de
+                                    chamados técnicos, diagnóstico simulado de
+                                    disponibilidade de serviços, latência de
+                                    rede e documentação de conformidade.
+                                </p>
+                                <ul class="tech-tags">
+                                    <li>HTML5 Semântico</li>
+                                    <li>CSS Modular</li>
+                                    <li>JavaScript</li>
+                                </ul>
+                                <div class="card-actions">
+                                    <a
+                                        href="suporte.html"
+                                        class="btn-card-primary"
+                                        >Acessar Central</a
+                                    >
+                                    <a
+                                        href="sobreNos.html"
+                                        class="btn-card-ghost"
+                                        >Sobre</a
+                                    >
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <!-- Seção 2: Serviços -->
+                    <div class="catalog-block" data-section="servico">
+                        <div class="block-head">
+                            <span class="eyebrow"
+                                >CONSULTORIA &amp; EXECUÇÃO</span
+                            >
+                            <h2>Serviços <span>Especializados</span></h2>
+                        </div>
+                        <div class="cards-grid">
+                            <article
+                                class="catalog-card"
+                                data-category="servico"
+                            >
+                                <div class="card-top">
+                                    <span class="card-badge badge-service"
+                                        >Engenharia de Software</span
+                                    >
+                                </div>
+                                <h3>Desenvolvimento Web Sob Medida</h3>
+                                <p>
+                                    Construção de aplicações web responsivas,
+                                    APIs REST, painéis administrativos e
+                                    sistemas internos com arquitetura limpa e
+                                    foco em desempenho.
+                                </p>
+                                <ul class="tech-tags">
+                                    <li>Back-End Java / Node.js</li>
+                                    <li>Front-end Responsivo</li>
+                                </ul>
+                                <div class="card-actions">
+                                    <a
+                                        href="faleConosco.html"
+                                        class="btn-card-primary"
+                                        >Orçar Projeto</a
+                                    >
+                                </div>
+                            </article>
+                            <article
+                                class="catalog-card"
+                                data-category="servico"
+                            >
+                                <div class="card-top">
+                                    <span class="card-badge badge-service"
+                                        >Dados &amp; Nuvem</span
+                                    >
+                                </div>
+                                <h3>Modelagem de Banco de Dados</h3>
+                                <p>
+                                    Estruturação, normalização, indexação e
+                                    otimização de consultas em bancos
+                                    relacionais e NoSQL para garantir
+                                    integridade e velocidade nas operações.
+                                </p>
+                                <ul class="tech-tags">
+                                    <li>MySQL</li>
+                                    <li>FireStore</li>
+                                    <li>SQL / Índices</li>
+                                </ul>
+                                <div class="card-actions">
+                                    <a
+                                        href="faleConosco.html"
+                                        class="btn-card-primary"
+                                        >Consultar</a
+                                    >
+                                </div>
+                            </article>
+                            <article
+                                class="catalog-card"
+                                data-category="servico"
+                            >
+                                <div class="card-top">
+                                    <span class="card-badge badge-service"
+                                        >Infraestrutura &amp; Suporte</span
+                                    >
+                                </div>
+                                <h3>Suporte Técnico &amp; Redes</h3>
+                                <p>
+                                    Diagnóstico de conectividade, configuração
+                                    de servidores locais, administração de
+                                    ambientes Windows / Linux e manutenção
+                                    preventiva de estações.
+                                </p>
+                                <ul class="tech-tags">
+                                    <li>Redes &amp; DNS</li>
+                                    <li>Servidores</li>
+                                    <li>Suporte N1/N2</li>
+                                </ul>
+                                <div class="card-actions">
+                                    <a
+                                        href="suporte.html"
+                                        class="btn-card-primary"
+                                        >Abrir Chamado</a
+                                    >
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <!-- Aviso de Portfólio -->
+                    <div class="catalog-disclaimer">
+                        <strong>Ambiente de Portfólio:</strong> Os produtos e
+                        serviços listados nesta página integram o portfólio
+                        acadêmico e técnico da Leão Sistemas para fins de
+                        demonstração de arquitetura e desenvolvimento.
+                    </div>
+                </div>
+            </section>
         </main>
-        <!-- Rodapé -->
         <div id="site-footer"></div>
         <script src="../js/layout.js"></script>
+        <script src="../js/produtosServicos.js"></script>
     </body>
 </html>
