@@ -62,11 +62,11 @@ document.addEventListener("DOMContentLoaded", async () => {
       <div class="wrap nav">
         <a class="logo" href="${indexUrl}">Leão Sistemas</a>
         <nav class="links">
-          <a href="${new URL("sobreNos.html", pagesBaseUrl).href}">Sobre Nós</a>
-          <a href="${new URL("produtosServicos.html", pagesBaseUrl).href}">Produtos e Serviços</a>
-          <a href="${new URL("suporte.html", pagesBaseUrl).href}">Suporte</a>
-          <a href="${new URL("sobreFundador.html", pagesBaseUrl).href}">Sobre o Fundador</a>
-          <a href="${new URL("faleConosco.html", pagesBaseUrl).href}">Fale Conosco</a>
+          <a href="${new URL("about-us.html", pagesBaseUrl).href}">Sobre Nós</a>
+          <a href="${new URL("products-services.html", pagesBaseUrl).href}">Produtos e Serviços</a>
+          <a href="${new URL("support.html", pagesBaseUrl).href}">Suporte</a>
+          <a href="${new URL("about-founder.html", pagesBaseUrl).href}">Sobre o Fundador</a>
+          <a href="${new URL("contact.html", pagesBaseUrl).href}">Fale Conosco</a>
         </nav>
       </div>
     </header>
