@@ -1,0 +1,323 @@
+/* ==========================================================================
+   PRODUTOS-SERVICOS.CSS — Estilos da página Produtos & Serviços
+   Projeto: Leão Sistemas
+   ========================================================================== */
+.catalog-page {
+    background-color: #0c090a;
+    color: #f5f5f5;
+}
+
+.catalog-page .container {
+    margin-inline: auto;
+    padding-inline: clamp(24px, 4vw, 56px);
+    box-sizing: border-box;
+}
+
+/* Hero */
+.catalog-hero {
+    position: relative;
+    min-height: 280px;
+    padding: 72px 0;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(
+            90deg,
+            #0c090a 0%,
+            rgba(12, 9, 10, 0.92) 48%,
+            rgba(12, 9, 10, 0.25) 100%
+        ),
+        url("../assets/images/hero-leao.png") right center / auto 105% no-repeat,
+        #0c090a;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    text-align: center;
+}
+
+.catalog-hero-content {
+    max-width: 780px;
+}
+
+.catalog-hero h1 {
+    font-size: clamp(2rem, 3.6vw, 3rem);
+    line-height: 1.15;
+    margin: 10px 0 14px;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.catalog-hero h1 span,
+.block-head h2 span {
+    color: var(--color-red);
+}
+
+.catalog-subtitle {
+    font-size: 1rem;
+    line-height: 1.65;
+    color: rgba(255, 255, 255, 0.82);
+    max-width: 62ch;
+    margin-inline: auto;
+}
+
+/* Conteúdo Principal */
+.catalog-page section.content.catalog-main {
+    padding-top: 44px;
+    padding-bottom: 64px;
+}
+
+/* Barra de Filtros */
+.filter-bar {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.78);
+    background-color: #130f11;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 999px;
+    cursor: pointer;
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.filter-btn:hover {
+    border-color: rgba(196, 22, 28, 0.6);
+    color: #ffffff;
+}
+
+.filter-btn.is-active {
+    background-color: var(--color-red);
+    border-color: var(--color-red);
+    color: #ffffff;
+}
+
+/* Blocos de Categoria */
+.catalog-block {
+    margin-bottom: 48px;
+}
+
+.catalog-block.is-hidden {
+    display: none;
+}
+
+.block-head {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 24px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.block-head h2 {
+    font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+    margin: 6px 0 0;
+    color: #ffffff;
+}
+
+/* Grid de Cards */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: stretch;
+}
+
+.catalog-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #130f11;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 14px;
+    padding: 26px;
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.32);
+    transition:
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.catalog-card:hover {
+    border-color: rgba(196, 22, 28, 0.6);
+    transform: translateY(-3px);
+}
+
+.card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.card-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.badge-product {
+    background-color: rgba(196, 22, 28, 0.16);
+    color: #ff5c63;
+    border: 1px solid rgba(196, 22, 28, 0.35);
+}
+
+.badge-service {
+    background-color: rgba(255, 255, 255, 0.06);
+    color: rgba(255, 255, 255, 0.88);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.card-status {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #4ade80;
+}
+
+.catalog-card h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 10px;
+    line-height: 1.35;
+}
+
+.catalog-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.76);
+    margin: 0 0 18px;
+}
+
+/* Tags de Tecnologia */
+.tech-tags {
+    list-style: none;
+    padding: 0;
+    margin: auto 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.tech-tags li {
+    padding: 4px 10px;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.85);
+    background-color: #1a1417;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+}
+
+/* Botões do Card */
+.card-actions {
+    display: flex;
+    gap: 10px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.btn-card-primary,
+.btn-card-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.btn-card-primary {
+    flex: 1;
+    background-color: var(--color-red);
+    border: 1px solid var(--color-red);
+    color: #ffffff;
+}
+
+.btn-card-primary:hover {
+    background-color: #a31116;
+}
+
+.btn-card-ghost {
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.btn-card-ghost:hover {
+    border-color: var(--color-red);
+    color: #ffffff;
+}
+
+/* Nota de Portfólio */
+.catalog-disclaimer {
+    padding: 16px 20px;
+    border-radius: 10px;
+    background-color: #130f11;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    font-size: 13px;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.72);
+    text-align: center;
+}
+
+.catalog-disclaimer strong {
+    color: var(--color-red);
+}
+
+/* Responsividade */
+@media (max-width: 1024px) {
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 720px) {
+    .catalog-hero {
+        min-height: 230px;
+        padding: 52px 0 44px;
+        background:
+            linear-gradient(
+                180deg,
+                rgba(12, 9, 10, 0.88) 0%,
+                rgba(12, 9, 10, 0.95) 100%
+            ),
+            url("../assets/images/hero-leao.png") 78% 20% / cover no-repeat,
+            #0c090a;
+    }
+
+    .catalog-page .container {
+        padding-inline: 20px;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .catalog-card {
+        padding: 22px 20px;
+    }
+}
