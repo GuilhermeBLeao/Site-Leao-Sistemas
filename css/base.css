@@ -6,7 +6,7 @@
 /* 1. Tipografia local (caminhos relativos à pasta css/) */
 @font-face {
     font-family: "Gotham";
-    src: url("../assets/fonts/GOTHAM-LIGHT.TTF") format("truetype");
+    src: url("../assets/fonts/gotham-light.ttf") format("truetype");
     font-weight: 300;
     font-style: normal;
     font-display: swap;
@@ -14,7 +14,7 @@
 
 @font-face {
     font-family: "Gotham";
-    src: url("../assets/fonts/GOTHAM-MEDIUM.TTF") format("truetype");
+    src: url("../assets/fonts/gotham-medium.ttf") format("truetype");
     font-weight: 500;
     font-style: normal;
     font-display: swap;
@@ -22,7 +22,7 @@
 
 @font-face {
     font-family: "Gotham";
-    src: url("../assets/fonts/GOTHAM-BOLD.TTF") format("truetype");
+    src: url("../assets/fonts/gotham-bold.ttf") format("truetype");
     font-weight: 700;
     font-style: normal;
     font-display: swap;

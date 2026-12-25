@@ -1,51 +1,55 @@
 # Leão Sistemas
 
-Site institucional demonstrativo da Leão Sistemas, criado como projeto de portfólio e estudo. Apresenta uma empresa fictícia de desenvolvimento de software sob demanda e reúne páginas sobre a empresa, seus serviços e canais de contato.
+**Acesse o projeto publicado no Render:** [https://leao-sistemas.onrender.com/index.html](https://leao-sistemas.onrender.com/index.html)
 
-## Tecnologias Utilizadas
+Site institucional demonstrativo da Leão Sistemas, desenvolvido como projeto de portfólio e estudo. O conteúdo apresenta uma empresa fictícia de desenvolvimento de software e infraestrutura de TI.
 
-- **HTML5:** Estrutura semântica e fragmentação de componentes reutilizáveis (header e footer).
-- **CSS3:** Arquitetura escalável dividida por responsabilidade (`base.css`, `layout.css`, `images.css`, `index.css`, `responsiveness.css`) com uso de Custom Properties (variáveis CSS), Grid e Flexbox.
-- **JavaScript (ES6+):** Carregamento dinâmico de fragmentos e atualização automática de elementos na interface.- CSS3
-- JavaScript sem dependências externas
+## Páginas e recursos
 
-## Páginas
+- `index.html` — apresentação, soluções em destaque, valores e áreas de atuação.
+- `pages/about-us.html` — apresentação da empresa, missão, valores e atuação.
+- `pages/products-services.html` — catálogo de produtos e serviços com filtros por categoria.
+- `pages/support.html` — área de suporte com diagnóstico visual e abertura simulada de chamados.
+- `pages/about-founder.html` — perfil, tecnologias e disponibilidade do fundador.
+- `pages/contact.html` — informações e formulário de contato demonstrativo.
+- `pages/fragments/header.html` e `pages/fragments/footer.html` — cabeçalho e rodapé compartilhados, carregados por JavaScript.
+- `assets/docs/privacy.pdf` — política de privacidade apresentada pelo site.
 
-- `pages/index.html` — página inicial
-- `pages/sobreNos.html` — sobre a empresa
-- `pages/produtosServicos.html` — produtos e serviços
-- `pages/suporte.html` — suporte
-- `pages/sobreFundador.html` — sobre o fundador
-- `pages/faleConosco.html` — contato
-- `pages/privacidade.html` — privacidade
+Os formulários e diagnósticos são demonstrações de interface. O envio de contato não transmite nem armazena mensagens, e a abertura de chamados não cria solicitações reais.
+
+## Tecnologias
+
+- **HTML5** para a estrutura das páginas.
+- **CSS3** com estilos organizados por base, layout, componentes e páginas, além de recursos responsivos.
+- **JavaScript** sem dependências externas para carregar fragmentos, controlar o menu e oferecer interações demonstrativas.
 
 ## Executar localmente
 
-Como o JavaScript carrega o cabeçalho e o rodapé com `fetch`, abra o projeto por um servidor HTTP local. Abrir o HTML diretamente como arquivo pode impedir o carregamento desses fragmentos.
-
-Com Python instalado, execute na raiz do projeto:
+O cabeçalho e o rodapé são carregados com `fetch`, então execute o site por um servidor HTTP local em vez de abrir os arquivos diretamente. Na raiz do projeto, rode:
 
 ```bash
 python -m http.server 8000
 ```
 
-Depois, acesse [http://localhost:8000/pages/](http://localhost:8000/pages/) e abra `index.html`. Também é possível usar uma extensão de servidor local, como Live Server, configurada para servir a raiz do projeto.
+Depois, acesse [http://localhost:8000/index.html](http://localhost:8000/index.html). Também é possível usar uma extensão como Live Server configurada para servir a raiz do projeto.
 
-## Estrutura
+## Estrutura do projeto
 
 ```text
 .
 ├── assets/
-│   ├── fonts/       # Fontes Gotham
-│   └── images/      # Logotipos e imagens do site
-├── css/             # Estilos base, páginas, layout e responsividade
-├── js/              # Comportamento do menu e carregamento de fragmentos
+│   ├── docs/         # Política de privacidade
+│   ├── fonts/        # Fontes Gotham
+│   └── images/       # Imagens, marcas e retrato
+├── css/              # Estilos globais, páginas e responsividade
+├── js/               # Layout e interações demonstrativas
 ├── pages/
-│   ├── fragments/   # Cabeçalho e rodapé compartilhados
-│   └── *.html       # Páginas do site
+│   ├── fragments/    # Cabeçalho e rodapé compartilhados
+│   └── *.html        # Páginas internas
+├── index.html
 └── README.md
 ```
 
-## Observação
+## Sobre o projeto
 
-Este é um site fictício de portfólio, sem operação comercial ativa nem vínculo vigente com registros anteriores da marca.
+A Leão Sistemas é fictícia e este repositório representa um projeto de portfólio e estudo; não há operação comercial ativa.
